@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://boffice.co.id/sitemap.xml
